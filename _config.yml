@@ -20,7 +20,18 @@ newsletter_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfx4rcmGbo7q54NDR
 poll_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfx4rcmGbo7q54NDRYCh9mh4ZuWkPOMdBfRvrNcYqa9K8XSbQ/viewform"
 google_site_verification: ""
 analytics:
-  provider: false
+  provider: false   # Google tag is loaded from _includes/head/custom.html
+
+repository: "yigitdagidir/dailyaifromyigit"
+comments:
+  provider: "giscus"
+  giscus:
+    repo_id: "R_kgDOWJLe_A"
+    category_name: "Announcements"
+    category_id: "DIC_kwDOWJLe_M4DM08p"
+    discussion_term: "pathname"
+    reaction_enabled: "1"
+    theme: "light"
 
 author:
   name: "Yiğit Dağıdır"
@@ -79,7 +90,7 @@ defaults:
       share: true
       related: true
       show_date: true
-      comments: false
+      comments: true
   - scope:
       path: "_pages"
       type: pages
