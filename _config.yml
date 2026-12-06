@@ -16,8 +16,8 @@ og_image: /assets/images/og-default.png
 logo: /assets/images/logo.png
 
 # Filled in after the forms and accounts are created
-newsletter_form_url: ""
-poll_form_url: ""
+newsletter_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfx4rcmGbo7q54NDRYCh9mh4ZuWkPOMdBfRvrNcYqa9K8XSbQ/viewform?embedded=true"
+poll_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSfx4rcmGbo7q54NDRYCh9mh4ZuWkPOMdBfRvrNcYqa9K8XSbQ/viewform"
 google_site_verification: ""
 analytics:
   provider: false
