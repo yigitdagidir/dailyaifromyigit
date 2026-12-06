@@ -3,7 +3,7 @@ title: "Sunday wrap: three deadlines to know, and the story of the week"
 date: 2026-12-06 09:00:00 +0300
 categories: [daily-brief]
 tags: ["Weekly wrap", "ChatGPT", "DeepSeek"]
-excerpt: "A short Sunday edition. Less news, more "what should I do about it"."
+excerpt: "A short Sunday edition. Less news, more \"what should I do about it\"."
 header:
   teaser: /assets/images/teaser-daily.png
   og_image: /assets/images/teaser-daily.png
