@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["ChatGPT", "Pricing", "Nvidia"]
 excerpt: "One story today matters to anyone paying for ChatGPT."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-26.png
+  og_image: /assets/images/daily/2026-11-26.png
 ---
 
 One story today matters to anyone paying for ChatGPT.
@@ -31,7 +31,7 @@ Source: [TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip
 
 Plus, Pro and Business plans are moving to one token-based allowance that covers both ChatGPT and Codex.
 
-Source: [Weekly brief citing OpenAI](https://warigonganga.substack.com/p/ai-this-week-nov-27-2026)
+Source: [TechCrunch](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
 
 ## What it means for students
 

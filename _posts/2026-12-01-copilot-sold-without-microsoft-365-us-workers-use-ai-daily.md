@@ -5,33 +5,27 @@ categories: [daily-brief]
 tags: ["Copilot", "Microsoft", "Work"]
 excerpt: "December opens with an unbundling and a survey that every student looking for an internship should read."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-01.png
+  og_image: /assets/images/daily/2026-12-01.png
 ---
 
 December opens with an unbundling and a survey that every student looking for an internship should read.
 
 <!--more-->
 
-## Today in three stories
+## Today's stories
 
 ### 1. Microsoft 365 Copilot no longer requires Microsoft 365
 
-From today, organisations can buy Copilot on its own, including companies that run on Google Workspace. It comes with Copilot in Word, Excel and PowerPoint and plugins for Google Drive, Sheets and Calendar. Outlook and Teams still need Microsoft 365. No price has been published.
+From today, organisations can buy Copilot on its own, including companies that run on Google Workspace. It is the same Copilot, and it connects to Google Drive, Sheets, Tasks, Calendar and Contacts through plugins.
 
-Source: [Weekly brief citing Microsoft](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [Microsoft](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077)
 
 ### 2. KPMG: 40% of US workers use AI daily
 
-In the American Worker Survey, 72% said they want more training. Fewer people than last year say their manager has explained how AI should be used.
+In the American Worker Survey, more than two-thirds of workers say they use AI several times a week. KPMG reads it as a call for more training and clearer career paths.
 
-Source: [Weekly brief citing KPMG](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
-
-### 3. Copilot left Samsung and LG televisions
-
-The TV version of Copilot was removed today. Not every surface needs an assistant.
-
-Source: [Weekly brief citing Microsoft](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [KPMG](https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html)
 
 ## What it means for students
 

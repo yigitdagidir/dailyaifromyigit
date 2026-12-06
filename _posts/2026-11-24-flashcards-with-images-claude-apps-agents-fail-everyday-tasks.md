@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["Gemini Notebook", "Claude", "AI agents"]
 excerpt: "Today has the most useful student update of the week, plus a reality check on AI agents."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-24.png
+  og_image: /assets/images/daily/2026-11-24.png
 ---
 
 Today has the most useful student update of the week, plus a reality check on AI agents.

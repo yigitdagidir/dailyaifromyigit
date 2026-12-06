@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["OpenAI", "Apple", "Anthropic"]
 excerpt: "Friday was about companies, not features."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-27.png
+  og_image: /assets/images/daily/2026-11-27.png
 ---
 
 Friday was about companies, not features.

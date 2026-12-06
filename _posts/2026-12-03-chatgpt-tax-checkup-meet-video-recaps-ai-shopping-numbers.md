@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["ChatGPT", "Google Meet", "Shopping"]
 excerpt: "Three launches aimed at ordinary tasks."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-03.png
+  og_image: /assets/images/daily/2026-12-03.png
 ---
 
 Three launches aimed at ordinary tasks.

@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["Gemini", "ChatGPT", "Translation"]
 excerpt: "Voice is the theme today."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-02.png
+  og_image: /assets/images/daily/2026-12-02.png
 ---
 
 Voice is the theme today.
@@ -17,15 +17,15 @@ Voice is the theme today.
 
 ### 1. Google released Gemini 4 Live
 
-The new real-time voice model is described as about three times faster than the previous one and adds voices with local accents. It is in the Gemini app and Search Live.
+Google says the new real-time voice model starts answering in about 0.4 seconds, more than three times faster than the previous one. It is in the Gemini app and rolling out in Search Live.
 
-Source: [Weekly brief citing Google](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [Android Headlines](https://androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html)
 
 ### 2. Live Translate works with any headphones
 
-Built on the same model, it translates live speech in more than 70 languages in the Google Translate app on Android and iPhone. It is also coming to Google Meet for eligible subscribers.
+Built on the same model, it translates live speech in more than 70 languages in the Google Translate app on Android and iPhone. It is also coming to Google Meet.
 
-Source: [Weekly brief citing Google](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [Android Headlines](https://androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html)
 
 ### 3. ChatGPT Dots reach Plus subscribers
 

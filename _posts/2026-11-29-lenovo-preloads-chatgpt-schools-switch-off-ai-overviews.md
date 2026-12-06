@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["ChatGPT", "Education", "Distribution"]
 excerpt: "Sunday's stories are about distribution: where AI shows up by default, and where it gets turned off."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-29.png
+  og_image: /assets/images/daily/2026-11-29.png
 ---
 
 Sunday's stories are about distribution: where AI shows up by default, and where it gets turned off.

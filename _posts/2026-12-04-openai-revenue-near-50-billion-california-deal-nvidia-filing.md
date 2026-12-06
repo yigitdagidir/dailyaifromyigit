@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["OpenAI", "Pricing", "Nvidia"]
 excerpt: "Money day. Two stories about how OpenAI sells, and one about trouble at Nvidia."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-04.png
+  og_image: /assets/images/daily/2026-12-04.png
 ---
 
 Money day. Two stories about how OpenAI sells, and one about trouble at Nvidia.

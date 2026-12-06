@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["ChatGPT", "Claude", "Gemini"]
 excerpt: "A busy Monday. Three of the big labs shipped something on the same day, and all three are about giving AI a bit more access than before."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-23.png
+  og_image: /assets/images/daily/2026-11-23.png
 ---
 
 A busy Monday. Three of the big labs shipped something on the same day, and all three are about giving AI a bit more access than before.

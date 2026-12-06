@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["ChatGPT", "Pricing", "Privacy"]
 excerpt: "A quieter day for launches and a louder one for pricing and privacy."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-25.png
+  og_image: /assets/images/daily/2026-11-25.png
 ---
 
 A quieter day for launches and a louder one for pricing and privacy.
@@ -25,7 +25,7 @@ Source: [TechCrunch](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt
 
 From December 30, reviews by licensed members are charged to the organisation through AI Credits by default. Teams that want to keep the current setup have to choose it before that date.
 
-Source: [Weekly brief citing the GitHub changelog](https://warigonganga.substack.com/p/ai-this-week-nov-27-2026)
+Source: [GitHub changelog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)
 
 ### 3. State attorneys general try to stop the sale of Character.AI chats
 

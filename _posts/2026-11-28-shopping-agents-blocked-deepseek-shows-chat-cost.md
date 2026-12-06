@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["AI agents", "Shopping", "DeepSeek"]
 excerpt: "A weekend edition with two stories about what AI costs and who lets it in."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-28.png
+  og_image: /assets/images/daily/2026-11-28.png
 ---
 
 A weekend edition with two stories about what AI costs and who lets it in.

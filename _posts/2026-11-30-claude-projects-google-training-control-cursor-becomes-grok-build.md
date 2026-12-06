@@ -5,8 +5,8 @@ categories: [daily-brief]
 tags: ["Claude", "Google", "Branding"]
 excerpt: "The last day of November brought one privacy setting that is worth switching on."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-11-30.png
+  og_image: /assets/images/daily/2026-11-30.png
 ---
 
 The last day of November brought one privacy setting that is worth switching on.
@@ -19,7 +19,7 @@ The last day of November brought one privacy setting that is worth switching on.
 
 A new setting stops your future activity in Search, Maps and Shopping from being used to train generative models, while your history stays on. It is rolling out worldwide over the coming months for personal accounts.
 
-Source: [Weekly brief citing Google](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [Google](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
 
 ### 2. New Claude projects arrive for Team and Enterprise
 
@@ -31,7 +31,7 @@ Source: [Claude release notes](https://support.claude.com/en/articles/12138966-r
 
 The popular coding editor has been rebranded under SpaceXSI. From December 7, @Cursor mentions in tools like Slack and GitHub become @Build.
 
-Source: [November timeline by Hello Growth](https://hellogrowth.ai/en/blog/ai-news-november-2026)
+Source: [The New Stack](https://thenewstack.io/spacex-cursor-grok-build/)
 
 ## What it means for students
 
