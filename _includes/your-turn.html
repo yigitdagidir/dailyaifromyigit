@@ -1,5 +1,6 @@
 <div class="notice--info">
   <h4 class="no_toc">Your turn</h4>
   <p>{{ include.question }}</p>
-  {% if site.poll_form_url != "" %}<p><a href="{{ site.poll_form_url }}" class="btn btn--primary">Answer in the reader poll</a> <a href="/newsletter/" class="btn btn--inverse">Get the newsletter</a></p>{% else %}<p><a href="/newsletter/" class="btn btn--primary">Get the newsletter</a></p>{% endif %}
+  <p>Leave a comment below, or vote in the reader poll.</p>
+  {% if site.poll_form_url != "" %}<p><a href="{{ site.poll_form_url }}" class="btn btn--primary">Open the reader poll</a> <a href="/newsletter/" class="btn btn--inverse">Get the newsletter</a></p>{% else %}<p><a href="/newsletter/" class="btn btn--primary">Get the newsletter</a></p>{% endif %}
 </div>
