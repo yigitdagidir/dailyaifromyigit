@@ -36,7 +36,6 @@ No technical background is needed.
 
 - **Sources are linked.** Every news item links to where it came from, so you can check it yourself. I prefer official company posts and release notes, then established outlets such as TechCrunch and The Verge.
 - **Reports are labelled.** If something is reported but not confirmed, the post says so.
-- **AI helps with the writing.** I use AI tools to research, draft and edit. I choose the topics, check the facts against the linked sources and decide the opinions and scores.
 - **No paid placements.** Nothing on this site is sponsored. If that changes, sponsored posts will be clearly marked.
 
 ## Get in touch
