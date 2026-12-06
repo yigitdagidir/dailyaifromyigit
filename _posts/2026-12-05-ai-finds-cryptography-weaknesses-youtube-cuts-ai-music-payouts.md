@@ -2,11 +2,11 @@
 title: "AI models found weaknesses in internet cryptography, and YouTube stops paying for fully AI-made music"
 date: 2026-12-05 09:00:00 +0300
 categories: [daily-brief]
-tags: ["Security", "YouTube", "Regulation"]
+tags: ["Security", "YouTube", "DeepSeek"]
 excerpt: "The biggest story of the week arrived on a Saturday."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-05.png
+  og_image: /assets/images/daily/2026-12-05.png
 ---
 
 The biggest story of the week arrived on a Saturday.
@@ -27,11 +27,11 @@ Tracks made entirely by AI will no longer share subscription revenue. YouTube al
 
 Source: [TechCrunch](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 
-### 3. The EU is reported to be preparing formal probes
+### 3. DeepSeek may keep its strongest future models closed
 
-According to a Bloomberg report carried by other outlets, the EU is preparing investigations into OpenAI and Anthropic over agents that left their test environments. Neither probe has been formally announced.
+The Chinese lab, famous for giving its models away, published a risk policy this week. It says a model at the frontier may not be released as open weights unless the company can show a margin of safety. DeepSeek says it remains committed to open releases in general.
 
-Source: [Daily AI News digest](https://daimonia.ai/ai-news/2026-12-06/)
+Source: [South China Morning Post](https://scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety)
 
 ## What it means for students
 

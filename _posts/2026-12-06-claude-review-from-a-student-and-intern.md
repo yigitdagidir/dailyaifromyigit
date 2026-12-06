@@ -38,6 +38,9 @@ Claude is the assistant I open most often. I use it at university and at my inte
 
 **Projects.** A project keeps files and instructions for one course or one piece of work in the same place, so I do not have to explain the background every time.
 
+![Claude's start screen on my account, in Turkish](/assets/images/shots/claude-home.png)
+*Claude's start screen on my account. I use the Turkish interface.*
+
 ## What is new
 
 The last two weeks brought several changes:
@@ -61,6 +64,17 @@ I follow these in the [Daily Brief](/daily-brief/).
 - **Usage limits.** On a heavy day you can reach the limit and have to wait.
 - **You must be 18.** Younger students cannot use it at all.
 - **Fewer extras.** If you want image and video generation in the same app, ChatGPT and Gemini offer more.
+
+## How it compares
+
+Claude is not the best at everything, and for some student jobs I would not pick it first.
+
+| Job | Better choice | Why |
+|---|---|---|
+| Revising for an exam | **Gemini Notebook** | Flashcards and quizzes from your own slides, free. See [my review](/reviews/gemini-notebook-review-i-gave-it-my-own-blog-posts/) |
+| Images, voice and a bit of everything | **ChatGPT** | More features in one app |
+| A small budget | **ChatGPT Go or Google AI Plus** | Claude has no plan under $20. See [the cheap plans compared](/comparisons/chatgpt-go-vs-google-ai-plus/) |
+| Long reports and many PDFs | **Claude** | This is where it is clearly ahead |
 
 ## Who should pay for it
 

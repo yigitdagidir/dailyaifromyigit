@@ -17,6 +17,13 @@ Exam week usually starts with a folder of forty slide decks and no plan. This gu
 
 <!--more-->
 
+## Watch: the five steps in 40 seconds
+
+<video controls preload="metadata" poster="/assets/images/teaser-guide.png" style="width:100%;border-radius:6px;">
+  <source src="/assets/video/study-kit-in-five-steps.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 ## What Gemini Notebook is
 
 Gemini Notebook is Google's study and research tool. It used to be called NotebookLM. You give it your own sources, and it answers only from them, with citations that link back to the exact passage. That last part is what makes it useful for studying: you can always check where an answer came from.
@@ -34,6 +41,9 @@ Add your lecture slides, your own notes and any readings your lecturer shared. P
 **Tip:** upload the lecturer's slides before anything else. Exams follow the lecturer, not the internet.
 {: .notice--info}
 
+![A notebook right after adding two sources, with an automatic title and summary](/assets/images/shots/notebook-overview.jpg)
+*A notebook a few seconds after I added two sources. I tested it with posts from this blog.*
+
 ## Step 3: Ask for a study guide first
 
 In the Studio panel, create a study guide. You get key terms, a summary and sample questions. Read it once from top to bottom. This is your map of the course.
@@ -42,11 +52,17 @@ In the Studio panel, create a study guide. You get key terms, a summary and samp
 
 Create flashcards from the same sources. Since late November they can include **images from your slides**, there is a **stopwatch** for timed rounds, and the mobile app can send **study reminders** ([Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html)).
 
+![The flashcard options in Gemini Notebook](/assets/images/shots/notebook-flashcards.jpg)
+*You can set the number of cards, the difficulty and the language before generating.*
+
 Edit the cards. Delete the obvious ones and add the questions you know your lecturer likes. Google added card editing in September ([Google](https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/)).
 
 ## Step 5: Take a quiz, then ask what you got wrong
 
 Generate a quiz and take it without looking at your notes. Afterwards, ask the notebook how you did. It can look at your latest quiz and tell you which topics to go back to. This is the step most people skip, and it is the one that saves the most time.
+
+![Quiz questions with numbered citations](/assets/images/shots/notebook-quiz.jpg)
+*Every answer links back to the source with a numbered citation.*
 
 ## Step 6: Listen on the way to campus
 
@@ -70,6 +86,6 @@ Create an Audio Overview. It turns your sources into a short podcast-style conve
 
 ## Is it worth paying for more?
 
-For studying, the free version is enough. The paid Google AI Pro plan raises limits and adds stronger models. If you are comparing paid plans, I put the three big assistants side by side in [ChatGPT vs Gemini vs Claude for students](/comparisons/chatgpt-vs-gemini-vs-claude-for-students/).
+For studying, the free version is enough. The paid Google AI Pro plan raises limits and adds stronger models. If you are comparing paid plans, I put the three big assistants side by side in [ChatGPT vs Gemini vs Claude for students](/comparisons/chatgpt-vs-gemini-vs-claude-for-students/). For a closer look at the tool itself, read my [Gemini Notebook review](/reviews/gemini-notebook-review-i-gave-it-my-own-blog-posts/).
 
 {% include your-turn.html question="What is the one course you wish you had this for last semester?" %}

@@ -2,11 +2,11 @@
 title: "Sunday wrap: three deadlines to know, and the story of the week"
 date: 2026-12-06 09:00:00 +0300
 categories: [daily-brief]
-tags: ["Weekly wrap", "ChatGPT", "DeepSeek"]
+tags: ["Weekly wrap", "ChatGPT", "Gemini"]
 excerpt: "A short Sunday edition. Less news, more \"what should I do about it\"."
 header:
-  teaser: /assets/images/teaser-daily.png
-  og_image: /assets/images/teaser-daily.png
+  teaser: /assets/images/daily/2026-12-06.png
+  og_image: /assets/images/daily/2026-12-06.png
 ---
 
 A short Sunday edition. Less news, more "what should I do about it".
@@ -19,7 +19,7 @@ A short Sunday edition. Less news, more "what should I do about it".
 
 If you built or rely on a custom GPT, this is the last week to copy your instructions and files somewhere safe.
 
-Source: [Weekly brief citing OpenAI](https://warigonganga.substack.com/p/ai-this-week-dec-4-2026)
+Source: [OpenAI Help Center](https://help.openai.com/articles/20001519)
 
 ### 2. GPT-5.6 Sol leaves ChatGPT chat on December 23
 
@@ -27,11 +27,11 @@ Most people will not notice, because GPT-6.2 Sol already runs the Chat tab for p
 
 Source: [OpenAI release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
-### 3. DeepSeek may stop releasing its strongest models as open weights
+### 3. Google's free student year ends on December 31
 
-The Next Web reported that the Chinese lab is considering keeping its most capable models closed. It would be a big change for one of the best-known open model makers.
+Eligible US college students aged 18 or over can still claim a free year of Google AI Pro until the end of the month. It needs a payment method and renews at $19.99 a month, so set a reminder if you take it.
 
-Source: [AI News digest](https://aienews.org/digest/2026-12-06/)
+Source: [AI for Mortals](https://www.aiformortals.co/blog/gemini-student-offer)
 
 ## What it means for students
 
