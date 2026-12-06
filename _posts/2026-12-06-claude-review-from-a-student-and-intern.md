@@ -74,7 +74,4 @@ Claude is an interesting case for a marketing course. Its two biggest rivals cha
 
 **8.5 out of 10.** The best of the three for documents and serious writing. It loses points for price and for having no student offer.
 
-**A note on how this review was made.** I use AI tools to help draft and edit posts on this blog, including this one. The opinions and the score are mine, and every factual claim links to its source. More on the [About page](/about/).
-{: .notice}
-
 {% include your-turn.html question="Have you tried Claude? What would you score it out of 10?" %}
