@@ -1,0 +1,15 @@
+main:
+  - title: "Daily Brief"
+    url: /daily-brief/
+  - title: "Reviews"
+    url: /reviews/
+  - title: "Comparisons"
+    url: /comparisons/
+  - title: "Guides"
+    url: /guides/
+  - title: "AI Marketing"
+    url: /ai-marketing/
+  - title: "About"
+    url: /about/
+  - title: "Newsletter"
+    url: /newsletter/
