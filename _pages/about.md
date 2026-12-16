@@ -27,6 +27,7 @@ No technical background is needed.
 | Section | What it is |
 |---|---|
 | [Daily Brief](/daily-brief/) | Three AI stories a day, with what they mean for students |
+| [AI at Work](/stories/) | Real people and companies using AI, told as stories |
 | [Reviews](/reviews/) | One product at a time |
 | [Comparisons](/comparisons/) | Similar tools side by side |
 | [Guides](/guides/) | Short how-to posts |
