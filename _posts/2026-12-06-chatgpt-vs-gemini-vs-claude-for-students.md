@@ -17,6 +17,9 @@ All three big assistants cost about the same. Only one has a real student offer,
 
 <!--more-->
 
+**Update, 16 December:** Since I wrote this, OpenAI released GPT-6.3 Astra and Anthropic opened its Duet agent to every paid plan. I have not seen a change to the $20 prices, so the advice below stands. The new names are explained in [this plain guide](/guides/skydive-duet-dots-neon-astra-a-plain-guide/).
+{: .notice--info}
+
 ## The short answer
 
 - **Pick Gemini** if you live in Google Docs, Drive and Gmail, or if you can claim the student offer.
