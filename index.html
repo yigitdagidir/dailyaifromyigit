@@ -1,15 +1,73 @@
 ---
 layout: home
-author_profile: true
+author_profile: false
 entries_layout: grid
 classes: wide
-header:
-  overlay_image: /assets/images/hero.png
-  overlay_filter: 0.25
-  actions:
-    - label: "Read today's brief"
-      url: /daily-brief/
-    - label: "Get the newsletter"
-      url: /newsletter/
-excerpt: "AI products, explained for students. Reviews, comparisons, guides and a five-minute daily brief."
+excerpt: "AI products, explained for students. A daily brief, real stories from companies, reviews, comparisons and guides."
 ---
+{% if paginator.page == 1 %}
+{% assign briefs = site.categories["daily-brief"] %}
+{% assign latest = briefs | first %}
+<section class="today" aria-label="Latest daily brief">
+  <div class="today__main">
+    <p class="today__label">Latest daily brief</p>
+    <p class="today__date">
+      <span class="today__num">{{ latest.date | date: "%-d" }}</span>
+      <span class="today__when">{{ latest.date | date: "%A" }}<span>{{ latest.date | date: "%B %Y" }}</span></span>
+    </p>
+    <h1 class="today__title"><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h1>
+    {% if latest.stories %}
+    <ol class="today__stories">
+      {% for story in latest.stories %}<li>{{ story }}</li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+    <p class="today__actions">
+      <a class="btn" href="{{ latest.url | relative_url }}">Read the brief</a>
+      <a class="today__more" href="/newsletter/">Get it by email</a>
+    </p>
+  </div>
+  <aside class="today__me">
+    <img src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}">
+    <strong>{{ site.author.name }}</strong>
+    <p>{{ site.author.bio }}</p>
+    <a href="/about/">About this blog</a>
+  </aside>
+</section>
+
+<nav class="week" aria-label="Earlier daily briefs">
+  {% for post in briefs limit: 7 offset: 1 %}
+  <a class="week__day" href="{{ post.url | relative_url }}">
+    <span class="week__top"><span class="week__num">{{ post.date | date: "%-d" }}</span><span class="week__dow">{{ post.date | date: "%a, %b" }}</span></span>
+    <span class="week__title">{{ post.title }}</span>
+  </a>
+  {% endfor %}
+</nav>
+
+<section class="work" aria-labelledby="work-title">
+  <div class="work__head">
+    <h2 id="work-title">AI at work</h2>
+    <p>Real people and real companies using AI, told as stories, with the parts the press release left out.</p>
+    <a href="/stories/">All stories</a>
+  </div>
+  <div class="work__grid">
+    {% for post in site.categories.stories limit: 4 %}
+    <a class="work__card" href="{{ post.url | relative_url }}">
+      <img src="{{ post.header.teaser | relative_url }}" alt="" loading="lazy">
+      <strong>{{ post.title }}</strong>
+      <span>{{ post.excerpt | strip_html | truncate: 120 }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<ul class="sections" aria-label="Sections">
+  <li><a href="/daily-brief/">Daily brief</a></li>
+  <li><a href="/stories/">AI at work</a></li>
+  <li><a href="/reviews/">Reviews</a></li>
+  <li><a href="/comparisons/">Comparisons</a></li>
+  <li><a href="/guides/">Guides</a></li>
+  <li><a href="/ai-marketing/">AI marketing</a></li>
+  <li><a href="/site-map/">Site map</a></li>
+</ul>
+{% endif %}
