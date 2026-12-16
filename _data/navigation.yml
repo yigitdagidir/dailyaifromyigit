@@ -1,6 +1,8 @@
 main:
   - title: "Daily"
     url: /daily-brief/
+  - title: "Stories"
+    url: /stories/
   - title: "Reviews"
     url: /reviews/
   - title: "Compare"
